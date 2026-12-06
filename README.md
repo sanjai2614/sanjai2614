@@ -42,7 +42,7 @@
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,jquery" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,jquery,ts,react,nextjs,tailwind,bootstrap" />
 </p>
 
 ### Backend Development
